@@ -15,7 +15,7 @@ genai.configure(api_key=api_key)
 # 한 번만 초기화되도록 st.cache_resource를 사용합니다.
 @st.cache_resource
 def get_model():
-    return genai.GenerativeModel('gemini-pro-vision')
+    return genai.GenerativeModel('gemini-1.5-flash-latest')
 
 model = get_model()
 
